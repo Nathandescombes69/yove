@@ -1,0 +1,100 @@
+name: yove
+description: A new Flutter project.
+
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  get: ^4.7.2
+  intl: ^0.20.2
+  get_storage: ^2.0.3
+  # dio: ^3.0.10
+  dartz: ^0.10.1
+  freezed: ^3.2.3
+  freezed_annotation: ^3.1.0
+  json_serializable: ^6.7.1
+  json_annotation: ^4.9.0
+  top_snackbar_flutter: ^1.0.2
+  url_launcher: ^6.0.17
+  build_runner: ^2.4.10
+  country_picker: ^2.0.22
+  icons_plus: ^5.0.0
+  file_picker: ^8.1.4
+  firebase_core: ^4.2.1
+  cloud_firestore: ^6.1.0
+  uuid: ^4.5.2
+  firebase_messaging: ^16.0.4
+  flutter_native_splash:
+  flutter_launcher_icons: ^0.14.3
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  analyzer: ^8.4.0
+
+dependency_overrides:
+  args: ^2.4.2
+  source_gen: ^4.0.2
+
+flutter:
+  assets:
+    - assets/logo/
+
+  fonts:
+    - family: Raleway
+      fonts:
+        - asset: fonts/Raleway-Medium.ttf
+    - family: Inter
+      fonts:
+        - asset: fonts/Inter-Regular.ttf
+        - asset: fonts/Inter-Thin.ttf
+          weight: 100
+        - asset: fonts/Inter-ExtraLight.ttf
+          weight: 200
+        - asset: fonts/Inter-Light.ttf
+          weight: 300
+        - asset: fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: fonts/Inter-SemiBold.ttf
+          weight: 600
+        - asset: fonts/Inter-Bold.ttf
+          weight: 700
+        - asset: fonts/Inter-ExtraBold.ttf
+          weight: 800
+        - asset: fonts/Inter-Black.ttf
+          weight: 900
+
+  uses-material-design: true
+
+flutter_native_splash:
+  color: "#ffffff"
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logo/logo.png"
+  adaptive_icon_background: "#ffcb02"
+  remove_alpha_ios: true
+
+scripts:
+  build: flutter pub run build_runner build --delete-conflicting-outputs
+  watch: flutter pub run build_runner watch --delete-conflicting-outputs
+  clean: flutter pub run build_runner clean
+  run_all: flutter run -d all
+  run_chrome: flutter run -d chromes
+  run_profil: flutter run --profile

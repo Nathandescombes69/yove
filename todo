@@ -1,0 +1,22 @@
+A faire 02/12/25:
+
+Images de profil a la premiere connexion => Fait
+Creation de service a la premiere connexion => Fait
+page de profile avec les services => fait
+possibilité de refaire apres 
+Ajouter isArtist dans l'inscription
+
+Partie réservation + Listing de rendez vous
+
+A faire 03/12/25
+Faire la partie avis
+Messagerie
+
+
+Les questions a poser : 
+Demander comment se passe le parcours utilisateur 
+Pour les disponibilités les utilisateurs peuvent uniquement prendre rendezvous dans la semaine qui arrive (par rapport a la maquette) ou alors je mets un calendrier et ils peuvent prendre rendez vous quand bon leurs semble dans la limite des horaires du coiffeur ?
+
+Page listing profile : Le bas padding
+Middleware Home Home artist
+JWT mettre plus long
